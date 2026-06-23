@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Amazon Clone</div>
+        <input type="text" placeholder="Search Products">
+        <button>Search</button>
+
+        
+        <div class="header-cart">
+            Cart Total: ₹<span id="cart-total">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <img src="images/banner.jpg" alt="Banner">
+    </section>
+
+    <section class="products">
+       
+        <div class="card">
+            <img src="images/product1.jpg" alt="">
+            <h3>Headphones</h3>
+            <p>&#x20B9;9000</p>
+            <button>Add To Cart</button>
+        </div>
+
+        
+        <div class="card">
+            <img src="images/product2.jpg" alt="">
+            <h3>Smart Watch</h3>
+            <p>&#x20B9;2999</p>
+            <button>Add To Cart</button>
+        </div>
+
+       
+        <div class="card">
+            <img src="images/product3.jpg" alt="">
+            <h3>Laptop</h3>
+            <p>&#x20B9;65000</p>
+            <button>Add To Cart</button>
+        </div>
+    </section>
+
+   
+    <section class="cart-section">
+        <h2>Your Cart</h2>
+        <div id="cart"></div>
+        <div class="cart-footer">
+            Total: ₹<span id="cart-total">0</span>
+        </div>
+    </section>
+
+   
+    <script src="script.js"></script>
+</body>
+</html>

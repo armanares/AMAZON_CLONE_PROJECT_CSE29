@@ -1,0 +1,66 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+header{
+    background:#131921;
+    color:white;
+    padding:15px;
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+header input{
+    flex:1;
+    padding:10px;
+}
+
+header button{
+    background:#febd69;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+.hero img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    border:1px solid #ddd;
+    padding:15px;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card button{
+    margin-top:10px;
+    background:#ffd814;
+    border:none;
+    padding:10px;
+    cursor:pointer;
+    width:100%;
+}
